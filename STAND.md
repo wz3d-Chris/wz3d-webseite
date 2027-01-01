@@ -11,8 +11,8 @@
 - Instagram @wz3d.gaming: geplant, noch nicht auf der Seite.
 
 ## Offen
-- Orbit Break: Google-Play-Knopf ergänzen, falls es dort erscheint
-- Echte Fotos für Prints
+- Orbit Break: kommt laut Christian auch zu Google Play, Knopf ergänzen, sobald es dort erscheint
+- Echte Fotos für Prints: Christian hat welche, sie fehlen hier noch
 - App-Store-Links eintragen, sobald Apple die beiden Spiele freigibt
-- @wz3d.gaming ergänzen, sobald es das Konto gibt
+- @wz3d.gaming wird gerade angelegt, danach auf der Seite ergänzen
 - https://www.wz3d.de zeigt noch eine Zertifikatswarnung, ohne www ist alles in Ordnung
