@@ -37,3 +37,9 @@ Zu Beginn **jeder** Sitzung, bevor du etwas änderst:
 - Claude bedient Seiten mit Anmeldung im eingebauten Browser der Claude-App auf Christians Laptop. Er meldet sich dort selbst an.
 - Hat die Sitzung keine Browser-Werkzeuge (meist bei „Cloud“), keinen Umweg bauen: kurz sagen, dass dafür eine Sitzung mit „Lokal“ am Laptop nötig ist, und mit dem Rest weitermachen.
 - Änderungen am Ende immer auf `main` zusammenführen, erst dann ist die Webseite aktuell.
+
+## Selbstständig arbeiten (Wunsch von Christian, 01.01.2027)
+- Arbeite selbstständig und erledige alles, was ohne ihn geht, in einem Zug. Triff kleine Entscheidungen selbst und sag am Ende kurz, was du gemacht hast.
+- Frag vorher nur: wenn etwas in einem Store eingereicht wird, etwas Geld oder kostenpflichtige Minuten kostet, etwas endgültig gelöscht wird, etwas in seinem Namen verschickt wird oder wenn eine feste Regel oben eine Frage verlangt.
+- Passwörter, Codes und Zahlungen gibt nur er selbst ein.
+- Fehlt dir der Browser für Apple, Google, AdMob, Codemagic oder Strato, sag in einem Satz, was dort zu tun ist. Christian gibt das im Chat „Catch Miu“ (normaler Claude-Chat, nicht Code) weiter, dort wird es erledigt. Mit dem Rest weitermachen.
