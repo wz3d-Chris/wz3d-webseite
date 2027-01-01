@@ -32,3 +32,8 @@ Zu Beginn **jeder** Sitzung, bevor du etwas änderst:
 - Keine Cookies, keine Auswertung, keine Schriften oder Bilder von fremden Servern. Kommt so etwas dazu, zuerst Datenschutz anpassen und Christian fragen. Ein Verkauf über die Seite braucht weitere Pflichtangaben, vorher ansprechen.
 - Dieses Projekt ist **öffentlich**: nie Passwörter, Kundendaten oder interne Notizen hier ablegen.
 - An den Strato-Einstellungen von wz3d.de nichts ändern, daran hängt auch die E-Mail.
+
+## Seiten mit Anmeldung
+- Claude bedient Seiten mit Anmeldung im eingebauten Browser der Claude-App auf Christians Laptop. Er meldet sich dort selbst an.
+- Hat die Sitzung keine Browser-Werkzeuge (meist bei „Cloud“), keinen Umweg bauen: kurz sagen, dass dafür eine Sitzung mit „Lokal“ am Laptop nötig ist, und mit dem Rest weitermachen.
+- Änderungen am Ende immer auf `main` zusammenführen, erst dann ist die Webseite aktuell.
