@@ -21,9 +21,9 @@ h1,h2,h3{font-family:Titel,Impact,sans-serif;font-weight:700;line-height:.95;mar
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
 .held h1.zeichen{font-size:clamp(34px,4.6vw,64px);margin:0}.zeichen span{display:block;margin-top:.22em}
 .wand{min-height:58vh;align-content:center;background:radial-gradient(ellipse 60% 62% at 50% 50%,#000 34%,#0009 74%,#0003),linear-gradient(#000c,#0000 18% 60%,#000),url(/img/wand.webp) 50% 40%/max(1500px,110%)}.wand .zeichen{width:min(440px,62%)}.kopf{position:relative;z-index:2}.wand{margin-top:-72px;padding-top:110px}
-.tore{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px)}.tor{text-decoration:none;display:block}.tor .bild{display:block}.tor h2{font-size:clamp(52px,7vw,104px);margin-top:30px}.tor p{margin:12px 0 24px;color:var(--g);max-width:26em}.tor b{font-weight:600;margin-left:18px;white-space:nowrap}.tor:hover .knopf{background:var(--gelb);border-color:var(--gelb)}
+.tore{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px)}.tor{display:flex;flex-direction:column}.tor .oben{text-decoration:none;display:block}.fuss{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:auto}.konto{font-weight:600;white-space:nowrap;text-decoration:none;padding:12px 0}.konto:hover{text-decoration:underline}.tor .bild{display:block}.tor h2{font-size:clamp(52px,7vw,104px);margin-top:30px}.tor p{margin:12px 0 24px;color:var(--g);max-width:26em}.tor:hover .knopf{background:var(--gelb);border-color:var(--gelb)}
 @media(max-width:820px){.tore{grid-template-columns:1fr;gap:56px}.wand{min-height:50vh}}
-@media(max-width:820px){.tor b{display:block;margin:14px 0 0}.held{padding-inline:20px}}
+@media(max-width:820px){.held{padding-inline:20px}}
 @media(max-width:520px){.kopf{gap:13px;font-size:15px}.kopf .heim{flex:none}.kopf .heim img{width:58px}}
 .held{padding-inline:var(--rand)}
 .insta{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 18px;margin:clamp(40px,6vw,80px) 0 0}.insta b{font-weight:600}
