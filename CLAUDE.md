@@ -1,0 +1,34 @@
+# Webseite wz3d.de (WZ3D, Christian Weitz)
+
+Mit Christian auf Deutsch sprechen, kurz, ohne Fachwörter. Mach so viel wie möglich selbst.
+
+## Zuerst immer fragen
+Zu Beginn **jeder** Sitzung, bevor du etwas änderst:
+1. Sieh selbst nach, was sich geändert hat, und vergleiche es mit `STAND.md`:
+   - Google Play: https://play.google.com/store/apps/developer?id=WZ3D (neue Apps, neue Namen, entfernte Apps)
+   - App Store: Suche nach „WZ3D“ (ist eine App dazugekommen, die auf der Seite noch „Bald im App Store“ hat?)
+   - Instagram: gibt es @wz3d.gaming schon?
+   Was du nicht abrufen kannst, sag kurz dazu.
+2. Frag Christian dann in einer kurzen Liste:
+   - **Apps:** Gibt es eine neue App oder ein neues Spiel? Ist etwas neu im App Store oder bei Google Play? Hat sich ein Name, ein Symbol oder eine Beschreibung geändert?
+   - **Prints:** Gibt es neue 3D-Drucke, Fotos oder Angebote? Soll etwas weg?
+   - **Sonst:** Neues auf Instagram, neue Kontaktdaten, etwas fürs Impressum?
+   Schreib dazu, was du selbst gefunden hast, und schlag vor, was auf die Seite sollte.
+3. Erst nach seiner Antwort ändern. Danach `STAND.md` anpassen.
+
+## Aufbau
+- `quelle/` ist die Vorlage: `bauen.py` (alle Texte und Links), `stil.css`, `img/`. Nur hier ändern.
+- `python3 quelle/bauen.py` schreibt die fertigen Seiten in den Hauptordner. Hochladen auf `main` stellt sie nach etwa einer Minute online.
+- `python3 quelle/ansehen.py` macht Bilder in drei Breiten und prüft Verweise. Vor jedem Hochladen laufen lassen und die Bilder ansehen.
+- Seiten: `/` (Logo, Gaming, Prints), `/gaming/`, dasselbe unter `/en/`, Impressum, Datenschutz.
+- Neue App: Eintrag in `SPIELE` in `bauen.py`, dazu `img/<kürzel>.webp` (1600 x 1000) und `img/icon-<kürzel>.webp` (256 x 256). App im App Store freigegeben: dort die Apple-Nummer bei `apple=` eintragen.
+- Nach einer Freigabe Texte auf Deutsch **und** Englisch anpassen.
+
+## Regeln
+- Schwarz und modern, Logo groß, kein Werbespruch unter dem Logo. Spielbilder haben den kantigen weißen Rahmen.
+- Das WZ3D-Logo darf nie abgeschnitten sein und steht in einem Bild höchstens einmal.
+- Nur Apps mit Store-Link zeigen, die wirklich veröffentlicht sind. Keine erfundenen Bewertungen, Zahlen oder Angebote, keine fremden Logos oder Figuren.
+- Prints: Im Moment führt der Knopf zu Instagram @wz3d.prints, das Vasenbild ist ein gezeichneter Platzhalter. Sobald echte Fotos da sind, ersetzen und eine eigene Seite `/prints/` vorschlagen. Auf Fotos keine fremden Personen und keine Namen von Kindern zeigen. Vereinswappen nur, wenn Christian die Erlaubnis dafür hat.
+- Keine Cookies, keine Auswertung, keine Schriften oder Bilder von fremden Servern. Kommt so etwas dazu, zuerst Datenschutz anpassen und Christian fragen. Ein Verkauf über die Seite braucht weitere Pflichtangaben, vorher ansprechen.
+- Dieses Projekt ist **öffentlich**: nie Passwörter, Kundendaten oder interne Notizen hier ablegen.
+- An den Strato-Einstellungen von wz3d.de nichts ändern, daran hängt auch die E-Mail.

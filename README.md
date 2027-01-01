@@ -1,3 +1,3 @@
-# Webseite wz3d.de
+# wz3d.de
 
-Fertige Seiten, gebaut mit `web/bauen.py` aus dem Projekt mosaikmaeuse. Bitte nicht hier von Hand ändern.
+Webseite von WZ3D. Vorlage in `quelle/`, Hinweise in `CLAUDE.md`, aktueller Inhalt in `STAND.md`.
