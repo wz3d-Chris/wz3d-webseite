@@ -7,7 +7,7 @@
 | Würfel 3D | de.wz3d.diceroller | 6840665444 |
 | Orbit Break | nicht gefunden (kein Knopf) | 6826525994 |
 
-- Prints: Link zu Instagram @wz3d.prints, Bild mit Slicer und echten Drucken (Pokale Tanzfabrik, Vasen, Kürbisse, Schmetterling).
+- Prints: Link zu Instagram @wz3d.prints, Bild mit eigener Konstruktion und echten Drucken (Pokale Tanzfabrik, Vasen, Kürbisse, Schmetterling).
 - Instagram @wz3d.gaming: Link unter den Spielen (deutsch und englisch).
 
 ## Offen

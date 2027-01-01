@@ -28,7 +28,7 @@ Zu Beginn **jeder** Sitzung, bevor du etwas änderst:
 - Schwarz und modern, Logo gut sichtbar, aber nicht riesig (Wunsch von Christian, etwa 440 Pixel breit), kein Werbespruch unter dem Logo. Spielbilder haben den kantigen weißen Rahmen.
 - Das WZ3D-Logo darf nie abgeschnitten sein und steht in einem Bild höchstens einmal.
 - Nur Apps mit Store-Link zeigen, die wirklich veröffentlicht sind. Keine erfundenen Bewertungen, Zahlen oder Angebote, keine fremden Logos oder Figuren.
-- Prints: Der Knopf führt zu Instagram @wz3d.prints. Das Bild zeigt den Slicer und echte Drucke, darunter die Pokale der Tanzfabrik (Christian ist dort Sponsor und hat es so gewünscht). Eine eigene Seite `/prints/` ist noch offen. Auf Fotos keine fremden Personen und keine Namen von Kindern zeigen. Vereinswappen nur, wenn Christian die Erlaubnis dafür hat.
+- Prints: Der Knopf führt zu Instagram @wz3d.prints. Das Bild zeigt eine eigene Konstruktion (kein Slicer, Wunsch von Christian) und echte Drucke, darunter die Pokale der Tanzfabrik (Christian ist dort Sponsor und hat es so gewünscht). Eine eigene Seite `/prints/` ist noch offen. Auf Fotos keine fremden Personen und keine Namen von Kindern zeigen. Vereinswappen nur, wenn Christian die Erlaubnis dafür hat.
 - Keine Cookies, keine Auswertung, keine Schriften oder Bilder von fremden Servern. Kommt so etwas dazu, zuerst Datenschutz anpassen und Christian fragen. Ein Verkauf über die Seite braucht weitere Pflichtangaben, vorher ansprechen.
 - Dieses Projekt ist **öffentlich**: nie Passwörter, Kundendaten oder interne Notizen hier ablegen.
 - An den Strato-Einstellungen von wz3d.de nichts ändern, daran hängt auch die E-Mail.
