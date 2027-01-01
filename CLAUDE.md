@@ -25,7 +25,7 @@ Zu Beginn **jeder** Sitzung, bevor du etwas änderst:
 - Nach einer Freigabe Texte auf Deutsch **und** Englisch anpassen.
 
 ## Regeln
-- Schwarz und modern, Logo groß, kein Werbespruch unter dem Logo. Spielbilder haben den kantigen weißen Rahmen.
+- Schwarz und modern, Logo gut sichtbar, aber nicht riesig (Wunsch von Christian, etwa 440 Pixel breit), kein Werbespruch unter dem Logo. Spielbilder haben den kantigen weißen Rahmen.
 - Das WZ3D-Logo darf nie abgeschnitten sein und steht in einem Bild höchstens einmal.
 - Nur Apps mit Store-Link zeigen, die wirklich veröffentlicht sind. Keine erfundenen Bewertungen, Zahlen oder Angebote, keine fremden Logos oder Figuren.
 - Prints: Im Moment führt der Knopf zu Instagram @wz3d.prints, das Vasenbild ist ein gezeichneter Platzhalter. Sobald echte Fotos da sind, ersetzen und eine eigene Seite `/prints/` vorschlagen. Auf Fotos keine fremden Personen und keine Namen von Kindern zeigen. Vereinswappen nur, wenn Christian die Erlaubnis dafür hat.
