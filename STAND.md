@@ -1,4 +1,4 @@
-# Was die Webseite gerade zeigt (1. Januar 2027)
+# Was die Webseite gerade zeigt (2. Januar 2027)
 
 | App | Google Play | App Store |
 |---|---|---|
@@ -7,7 +7,8 @@
 | Würfel 3D | de.wz3d.diceroller | 6840665444 |
 | Orbit Break | nicht gefunden (kein Knopf) | 6826525994 |
 
-- Prints: Link zu Instagram @wz3d.prints, Bild mit eigener Konstruktion und echten Drucken (Pokale Tanzfabrik, Vasen, Kürbisse, Schmetterling).
+- Shop `/prints/` seit 2. Januar 2027: 69 Artikel in 11 Kategorien, 55 Farben (Bambu Basic und Matt), Anfrage mit Fenster, deutsch und englisch.
+- Prints auf der Startseite: Link zu Instagram @wz3d.prints, Bild mit eigener Konstruktion und echten Drucken (Pokale Tanzfabrik, Vasen, Kürbisse, Schmetterling).
 - Instagram @wz3d.gaming: Link unter den Spielen (deutsch und englisch).
 
 ## Offen
